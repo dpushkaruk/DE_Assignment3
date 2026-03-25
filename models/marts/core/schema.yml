@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: fct_shipments
+    description: "Core fact table tracking all logistics shipments."
+    columns:
+      - name: shipment_id
+        description: "Primary key for the shipment."
+        tests:
+          - unique
+          - not_null
+      - name: origin_base_id
+        description: "Foreign key to the origin base."
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_bases')
+                field: base_id
+      - name: priority
+        description: "Priority level of the shipment."
+        tests:
+          - accepted_values:
+              values: ["routine", "urgent", "critical"]
+
+  - name: fct_vehicle_turnaround
+    description: "Incremental fact table tracking vehicle idle time between deliveries."
+    columns:
+      - name: shipment_id
+        description: "Primary key for the shipment turnaround record."
+        tests:
+          - unique
+          - not_null
+      - name: vehicle_id
+        description: "Identifier for the vehicle used."
+        tests:
+          - not_null

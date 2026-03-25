@@ -1,0 +1,11 @@
+
+    
+    
+    truncate table "mil_logistics"."main_raw"."bases";
+    -- dbt seed --
+    
+          COPY "mil_logistics"."main_raw"."bases" FROM 'C:\Users\dpush\Documents\DataEngineering_Ass3\seeds\bases.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  

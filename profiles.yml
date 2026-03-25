@@ -1,0 +1,7 @@
+mil_logistics_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: 'mil_logistics.duckdb'
+      threads: 4

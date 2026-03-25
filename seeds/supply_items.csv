@@ -1,0 +1,21 @@
+item_id,item_name,category,unit_of_measure,unit_cost,weight_kg,is_hazardous,created_at,updated_at
+1,5.56mm NATO Round,ammunition,box,420.0,12.0,True,2022-11-11 22:48:57,2024-05-28 21:44:01
+2,7.62mm Round,ammunition,box,380.0,14.0,True,2022-06-25 16:07:16,2024-05-08 08:34:22
+3,120mm Mortar Shell,ammunition,crate,4800.0,85.0,True,2022-10-27 04:56:58,2024-05-28 20:31:14
+4,155mm Artillery Shell,ammunition,crate,8500.0,120.0,True,2022-11-29 18:32:28,2024-05-22 08:55:32
+5,Diesel Fuel,fuel,barrel,180.0,180.0,True,2022-09-06 15:20:57,2024-05-24 17:06:35
+6,Gasoline AI-95,fuel,barrel,195.0,160.0,True,2022-06-05 11:00:39,2024-06-06 01:10:30
+7,Engine Oil 15W-40,fuel,canister,65.0,20.0,False,2022-07-15 11:41:58,2024-06-06 04:30:01
+8,MRE Pack Standard,rations,case,85.0,9.0,False,2022-12-26 12:55:34,2024-06-12 21:40:19
+9,MRE Pack Winter,rations,case,95.0,10.5,False,2022-09-12 14:59:27,2024-06-14 14:57:53
+10,Water Purification Tab,rations,pack,42.0,2.0,False,2022-10-11 02:39:54,2024-04-11 19:56:07
+11,IFAK First Aid Kit,medical,unit,120.0,1.5,False,2022-09-22 23:37:10,2024-05-13 05:04:35
+12,Trauma Kit Advanced,medical,unit,350.0,4.0,False,2022-08-01 10:08:13,2024-05-15 01:15:10
+13,Surgical Kit Field,medical,unit,1200.0,8.0,False,2022-06-02 06:14:54,2024-06-10 02:35:47
+14,Tire 14.00R20,spare_parts,unit,580.0,65.0,False,2022-09-11 06:57:49,2024-05-19 14:27:00
+15,Alternator 24V,spare_parts,unit,320.0,12.0,False,2022-08-09 09:09:22,2024-05-20 06:59:02
+16,Harris PRC-152 Radio,communications,unit,3200.0,1.2,False,2022-07-12 07:49:14,2024-06-24 12:27:19
+17,Night Vision Device,communications,unit,2800.0,0.8,False,2022-09-24 21:42:25,2024-06-21 17:13:54
+18,Plate Carrier Vest,protective_gear,unit,650.0,8.5,False,2022-12-15 03:45:39,2024-05-30 03:00:12
+19,Ballistic Helmet ACH,protective_gear,unit,380.0,1.4,False,2022-08-17 05:59:09,2024-04-15 20:08:28
+20,Tourniquet CAT,medical,unit,28.0,0.1,False,2022-10-24 05:07:46,2024-06-14 00:46:44
